@@ -82,7 +82,7 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 | [`ket-qua/`](ket-qua/) | Kết quả chạy `v1.csv`, `v2.csv`; header gợi ý ở [`ket-qua/README.md`](ket-qua/README.md) |
 | [`scripts/`](scripts/) | Script tự kiểm: `kiem_dataset.py`, `cham_ket_qua.py`, `kiem_nop_bai.py` |
 | [`docs/`](docs/) | Hướng dẫn từng bước |
-| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm · cách nộp · điểm tự kiểm từng chặng |
+| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) · [RULES.md](RULES.md) | Thang 100 điểm · cách nộp · điểm tự kiểm từng chặng · quy định |
 
 ## Thông tin học viên
 
@@ -96,3 +96,7 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 - Kết quả v1: <!-- Điền sau khi chạy -->
 - Kết quả v2: <!-- Điền sau khi chạy -->
 - Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+
+## Góp ý bài lab (30 giây)
+
+Chia sẻ phần hướng dẫn còn khó hiểu qua [form góp ý K5](https://docs.google.com/forms/d/e/1FAIpQLSd8Mh7YkGEn-hnaePgbli4KqJ8-rkzCrFOIjr3YyCcrDs1UHA/viewform), chọn **Track 1**, rồi chọn **L3 · Day21**.
